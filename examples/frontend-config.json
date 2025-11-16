@@ -1,0 +1,27 @@
+{
+  "name": "my-frontend-app",
+  "type": "frontend-only",
+  "language": "vi",
+  "techStack": {
+    "frontend": {
+      "framework": "Next.js",
+      "version": "14.0.0",
+      "language": "TypeScript",
+      "stateManagement": "Zustand",
+      "styling": "Tailwind CSS",
+      "uiComponents": "shadcn/ui",
+      "formHandling": "React Hook Form",
+      "validation": "Zod"
+    }
+  },
+  "teamContext": {
+    "size": "solo",
+    "experienceLevel": "senior",
+    "developmentPace": "rapid-prototyping"
+  },
+  "constraints": {
+    "security": "standard",
+    "performance": "standard",
+    "compliance": []
+  }
+}

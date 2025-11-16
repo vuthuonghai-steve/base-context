@@ -1,0 +1,48 @@
+{
+  "name": "my-mobile-app",
+  "type": "mobile",
+  "language": "vi",
+  "techStack": {
+    "frontend": {
+      "framework": "React Native",
+      "version": "0.73.0",
+      "language": "TypeScript",
+      "stateManagement": "Redux Toolkit",
+      "styling": "NativeWind",
+      "uiComponents": "React Native Paper",
+      "formHandling": "React Hook Form",
+      "validation": "Yup"
+    },
+    "backend": {
+      "runtime": "Node.js",
+      "version": "18.x",
+      "framework": "Express",
+      "language": "TypeScript",
+      "database": "PostgreSQL",
+      "orm": "TypeORM",
+      "authentication": "Firebase Auth",
+      "apiType": "REST"
+    },
+    "database": {
+      "type": "PostgreSQL",
+      "version": "15",
+      "orm": "TypeORM"
+    },
+    "infrastructure": {
+      "hosting": "Firebase",
+      "cicd": "Fastlane",
+      "monitoring": "Firebase Analytics",
+      "logging": "Sentry"
+    }
+  },
+  "teamContext": {
+    "size": "2-5",
+    "experienceLevel": "mixed",
+    "developmentPace": "production-grade"
+  },
+  "constraints": {
+    "security": "high",
+    "performance": "standard",
+    "compliance": ["gdpr"]
+  }
+}

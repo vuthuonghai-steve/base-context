@@ -1,0 +1,39 @@
+# Source files
+src/
+*.ts
+!*.d.ts
+
+# Development files
+tsconfig.json
+.vscode/
+.kiro/
+.claude/
+
+# Test files
+tests/
+test/
+*.test.ts
+*.spec.ts
+
+# Documentation (except README)
+CLAUDE.md
+AI-DOCS-GENERATOR.md.md
+IMPLEMENTATION-SUMMARY.md
+
+# Build artifacts
+node_modules/
+.DS_Store
+*.log
+npm-debug.log*
+
+# Git files
+.git/
+.gitignore
+.github/
+
+# Examples (keep in package)
+# examples/
+
+# CI/CD
+.travis.yml
+.circleci/

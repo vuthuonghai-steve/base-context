@@ -1,0 +1,63 @@
+{
+  "name": "ai-docs-generator",
+  "version": "1.0.0",
+  "description": "AI Documentation Generator - Creates comprehensive, modular documentation structures for software projects to help AI coding assistants understand codebases",
+  "main": "dist/index.js",
+  "bin": {
+    "ai-docs-gen": "bin/ai-docs-gen"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "clean": "rm -rf dist",
+    "test": "echo \"No tests yet\" && exit 0",
+    "prepublishOnly": "npm run clean && npm run build && npm test",
+    "postpublish": "git tag v$npm_package_version && git push --tags"
+  },
+  "keywords": [
+    "documentation",
+    "ai",
+    "ai-assistant",
+    "code-generation",
+    "cli",
+    "documentation-generator",
+    "claude",
+    "chatgpt",
+    "copilot",
+    "context-management",
+    "project-documentation",
+    "typescript",
+    "vietnamese"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ai-docs-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/ai-docs-generator/issues"
+  },
+  "homepage": "https://github.com/yourusername/ai-docs-generator#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist/",
+    "templates/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/commander": "^2.12.0",
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "commander": "^14.0.2",
+    "inquirer": "^9.0.0"
+  }
+}

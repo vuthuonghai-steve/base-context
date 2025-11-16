@@ -1,0 +1,6 @@
+{
+  "name": "test",
+  "type": "fullstack"
+  // Missing comma and invalid JSON
+  "techStack": {}
+}

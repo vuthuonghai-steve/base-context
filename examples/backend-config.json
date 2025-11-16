@@ -1,0 +1,38 @@
+{
+  "name": "my-backend-api",
+  "type": "backend-only",
+  "language": "vi",
+  "techStack": {
+    "backend": {
+      "runtime": "Node.js",
+      "version": "20.x",
+      "framework": "NestJS",
+      "language": "TypeScript",
+      "database": "MongoDB",
+      "orm": "Mongoose",
+      "authentication": "OAuth2",
+      "apiType": "GraphQL"
+    },
+    "database": {
+      "type": "MongoDB",
+      "version": "7.0",
+      "orm": "Mongoose"
+    },
+    "infrastructure": {
+      "hosting": "Google Cloud",
+      "cicd": "GitLab CI",
+      "monitoring": "Prometheus",
+      "logging": "ELK Stack"
+    }
+  },
+  "teamContext": {
+    "size": "6-10",
+    "experienceLevel": "senior",
+    "developmentPace": "production-grade"
+  },
+  "constraints": {
+    "security": "high",
+    "performance": "real-time",
+    "compliance": ["soc2", "gdpr"]
+  }
+}

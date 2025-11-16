@@ -1,0 +1,46 @@
+{
+  "name": "my-fullstack-app",
+  "type": "fullstack",
+  "language": "vi",
+  "techStack": {
+    "frontend": {
+      "framework": "React",
+      "version": "18.x",
+      "language": "TypeScript",
+      "stateManagement": "Redux Toolkit",
+      "styling": "Tailwind CSS",
+      "uiComponents": "shadcn/ui"
+    },
+    "backend": {
+      "runtime": "Node.js",
+      "version": "20.x",
+      "framework": "Express",
+      "language": "TypeScript",
+      "database": "PostgreSQL",
+      "orm": "Prisma",
+      "authentication": "JWT",
+      "apiType": "REST"
+    },
+    "database": {
+      "type": "PostgreSQL",
+      "version": "15.x",
+      "orm": "Prisma"
+    },
+    "infrastructure": {
+      "hosting": "AWS",
+      "cicd": "GitHub Actions",
+      "monitoring": "CloudWatch",
+      "logging": "Winston"
+    }
+  },
+  "teamContext": {
+    "size": "2-5",
+    "experienceLevel": "mixed",
+    "developmentPace": "production-grade"
+  },
+  "constraints": {
+    "security": "high",
+    "performance": "high-traffic",
+    "compliance": ["GDPR"]
+  }
+}
